@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Activities — NepalVista</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><i class="fa fa-mountain-sun"></i> Nepal<span>Vista</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+        <li><a href="activities.html" class="nav-link active">Activities</a></li>
+        <li><a href="packages.html" class="nav-link">Packages</a></li>
+        <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="contact.html" class="btn btn-nav">Book Now</a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="page-header-bg">
+      <img src="images/Mountain-Peaks.jpg" alt="Activities" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container page-header-content">
+      <h1>Our <span>Activities</span></h1>
+      <p>Thrilling adventures, cultural experiences and more await you in Nepal</p>
+    </div>
+  </section>
+
+  <section class="activities" style="padding:80px 0;">
+    <div class="container">
+      <div class="filter-tabs" id="actFilterTabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="adventure">Adventure</button>
+        <button class="filter-btn" data-filter="trekking">Trekking</button>
+        <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+        <button class="filter-btn" data-filter="culture">Culture</button>
+        <button class="filter-btn" data-filter="photography">Photography</button>
+      </div>
+      <div class="act-grid" id="actGrid">
+        <div class="act-card" data-category="adventure">
+          <div class="act-img-wrap"><img src="images/Paraglidingg.jpg" alt="Paragliding" /></div>
+          <div class="act-body"><div class="act-icon-wrap adventure-bg"><i class="fa fa-person-falling-burst"></i></div><h3>Paragliding</h3><p>Soar above Pokhara and Phewa Lake with breathtaking Himalayan views.</p><div class="act-footer"><span class="act-price">From $80</span><span class="act-tag adventure-tag">ADVENTURE</span></div></div>
+        </div>
+        <div class="act-card" data-category="wildlife">
+          <div class="act-img-wrap"><img src="images/Jungle-safari.jpg" alt="Jungle Safari" /></div>
+          <div class="act-body"><div class="act-icon-wrap wildlife-bg"><i class="fa fa-paw"></i></div><h3>Jungle Safari</h3><p>Spot rhinos, tigers and elephants in Chitwan National Park jungle.</p><div class="act-footer"><span class="act-price">From $120</span><span class="act-tag wildlife-tag">WILDLIFE</span></div></div>
+        </div>
+        <div class="act-card" data-category="trekking">
+          <div class="act-img-wrap"><img src="images/Everest-Sunrise.jpg" alt="Everest Sunrise" /></div>
+          <div class="act-body"><div class="act-icon-wrap trekking-bg"><i class="fa fa-mountain-sun"></i></div><h3>Everest Sunrise</h3><p>Witness the world's most stunning sunrise from Kala Patthar summit.</p><div class="act-footer"><span class="act-price">From $950</span><span class="act-tag trekking-tag">TREKKING</span></div></div>
+        </div>
+        <div class="act-card" data-category="trekking">
+          <div class="act-img-wrap"><img src="images/Mountain-Peaks.jpg" alt="Mountain Trekking" /></div>
+          <div class="act-body"><div class="act-icon-wrap trekking-bg"><i class="fa fa-person-hiking"></i></div><h3>Mountain Trekking</h3><p>Trek scenic Himalayan trails with certified guides and full support team.</p><div class="act-footer"><span class="act-price">From $200</span><span class="act-tag trekking-tag">TREKKING</span></div></div>
+        </div>
+        <div class="act-card" data-category="culture">
+          <div class="act-img-wrap"><img src="images/Pashupatinath.jpg" alt="Temple Tour" /></div>
+          <div class="act-body"><div class="act-icon-wrap culture-bg"><i class="fa fa-place-of-worship"></i></div><h3>Temple &amp; Culture Tour</h3><p>Explore sacred temples, stupas and the rich spiritual heritage of Nepal.</p><div class="act-footer"><span class="act-price">From $60</span><span class="act-tag culture-tag">CULTURE</span></div></div>
+        </div>
+        <div class="act-card" data-category="photography">
+          <div class="act-img-wrap"><img src="images/Trek-path.jpg" alt="Photography Tour" /></div>
+          <div class="act-body"><div class="act-icon-wrap photo-bg"><i class="fa fa-camera"></i></div><h3>Photography Tour</h3><p>Capture stunning mountain peaks and landscapes with a professional guide.</p><div class="act-footer"><span class="act-price">From $150</span><span class="act-tag photo-tag">PHOTOGRAPHY</span></div></div>
+        </div>
+        <div class="act-card" data-category="adventure">
+          <div class="act-img-wrap"><img src="images/Paragliding Pokhara.jpg" alt="Bungee Jumping" /></div>
+          <div class="act-body"><div class="act-icon-wrap adventure-bg"><i class="fa fa-bolt"></i></div><h3>Bungee Jumping</h3><p>Take the plunge at one of Asia's highest bungee jumps — 160 meters of pure adrenaline!</p><div class="act-footer"><span class="act-price">From $110</span><span class="act-tag adventure-tag">ADVENTURE</span></div></div>
+        </div>
+        <div class="act-card" data-category="culture">
+          <div class="act-img-wrap"><img src="images/Kathmandu.jpg" alt="Cooking Class" /></div>
+          <div class="act-body"><div class="act-icon-wrap culture-bg"><i class="fa fa-utensils"></i></div><h3>Nepali Cooking Class</h3><p>Learn to cook authentic Nepali dishes — dal bhat, momos, and more with a local family.</p><div class="act-footer"><span class="act-price">From $45</span><span class="act-tag culture-tag">CULTURE</span></div></div>
+        </div>
+        <div class="act-card" data-category="wildlife">
+          <div class="act-img-wrap"><img src="images/Chitwan Safari.jpg" alt="Bird Watching" /></div>
+          <div class="act-body"><div class="act-icon-wrap wildlife-bg"><i class="fa fa-feather"></i></div><h3>Bird Watching</h3><p>Nepal is home to 900+ bird species. Join our expert for an unforgettable birding tour.</p><div class="act-footer"><span class="act-price">From $75</span><span class="act-tag wildlife-tag">WILDLIFE</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><i class="fa fa-mountain-sun"></i> Nepal<span>Vista</span></a>
+          <p>Your trusted partner for unforgettable Himalayan adventures.</p>
+          <div class="footer-socials">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><i class="fa fa-location-dot"></i> Thamel, Kathmandu</li>
+            <li><i class="fa fa-phone"></i> +977-98XXXXXXXX</li>
+            <li><i class="fa fa-envelope"></i> info@nepalvista.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 NepalVista. All rights reserved.</p>
+        <p>Made with ❤️ in Nepal 🇳🇵</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('hamburger').addEventListener('click', function () {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+    var filterBtns = document.querySelectorAll('#actFilterTabs .filter-btn');
+    var actCards = document.querySelectorAll('#actGrid .act-card');
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        filterBtns.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        var filter = btn.getAttribute('data-filter');
+        actCards.forEach(function (card) {
+          card.style.display = (filter === 'all' || card.getAttribute('data-category') === filter) ? 'block' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

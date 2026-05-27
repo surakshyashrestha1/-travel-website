@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reviews — NepalVista</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    .reviews-section{padding:80px 0;background:var(--navy);}
+    .rating-summary{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:center;background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.1);border-radius:var(--radius);padding:40px;margin-bottom:56px;}
+    .rating-big{text-align:center;}
+    .rating-big .num{font-family:'Playfair Display',serif;font-size:72px;color:var(--white);line-height:1;}
+    .rating-big .stars-big{color:var(--gold);font-size:22px;letter-spacing:4px;margin:6px 0;}
+    .rating-big p{color:rgba(255,255,255,0.55);font-size:13px;}
+    .bar-row{display:flex;align-items:center;gap:12px;margin-bottom:12px;}
+    .bar-label{color:rgba(255,255,255,0.7);font-size:13px;width:40px;text-align:right;}
+    .bar-track{flex:1;height:8px;background:rgba(255,255,255,0.1);border-radius:4px;overflow:hidden;}
+    .bar-fill{height:100%;background:var(--gold);border-radius:4px;}
+    .bar-count{color:rgba(255,255,255,0.5);font-size:12px;width:30px;}
+    .testi-grid-4{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;}
+    @media(max-width:768px){.rating-summary{grid-template-columns:1fr;gap:28px;}.testi-grid-4{grid-template-columns:1fr;}}
+  </style>
+</head>
+<body>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><i class="fa fa-mountain-sun"></i> Nepal<span>Vista</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+        <li><a href="activities.html" class="nav-link">Activities</a></li>
+        <li><a href="packages.html" class="nav-link">Packages</a></li>
+        <li><a href="reviews.html" class="nav-link active">Reviews</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="contact.html" class="btn btn-nav">Book Now</a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="page-header-bg">
+      <img src="images/Himalayan-mountains-Nepal.jpg" alt="Reviews" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container page-header-content">
+      <h1>Traveler <span>Reviews</span></h1>
+      <p>Real experiences from real adventurers who trusted us</p>
+    </div>
+  </section>
+
+  <section class="reviews-section">
+    <div class="container">
+      <div class="rating-summary">
+        <div class="rating-big">
+          <div class="num">4.9</div>
+          <div class="stars-big">★★★★★</div>
+          <p>Based on 2,400+ reviews</p>
+        </div>
+        <div class="rating-bars">
+          <div class="bar-row"><span class="bar-label">5 ★</span><div class="bar-track"><div class="bar-fill" style="width:87%"></div></div><span class="bar-count">87%</span></div>
+          <div class="bar-row"><span class="bar-label">4 ★</span><div class="bar-track"><div class="bar-fill" style="width:9%"></div></div><span class="bar-count">9%</span></div>
+          <div class="bar-row"><span class="bar-label">3 ★</span><div class="bar-track"><div class="bar-fill" style="width:3%"></div></div><span class="bar-count">3%</span></div>
+          <div class="bar-row"><span class="bar-label">2 ★</span><div class="bar-track"><div class="bar-fill" style="width:1%"></div></div><span class="bar-count">1%</span></div>
+          <div class="bar-row"><span class="bar-label">1 ★</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span class="bar-count">0%</span></div>
+        </div>
+      </div>
+      <div class="testi-grid-4">
+        <div class="testi-card featured-testi">
+          <div class="quote">"</div><div class="stars">★★★★★</div>
+          <p>From booking to the last day, everything was perfectly organized. Pokhara was magical — the paragliding was something I'll never forget!</p>
+          <div class="testi-author"><img src="images/Sarah-Chen.jpg" alt="Sarah Chen" /><div><strong>Sarah Chen</strong><span>🇺🇸 New York, USA</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="quote">"</div><div class="stars">★★★★★</div>
+          <p>The Everest Base Camp trek was the most incredible experience of my life. Our guide Pemba was knowledgeable and always kept us safe!</p>
+          <div class="testi-author"><img src="images/James Wilson.jpg" alt="James Wilson" /><div><strong>James Wilson</strong><span>🇬🇧 London, UK</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="quote">"</div><div class="stars">★★★★★</div>
+          <p>Chitwan safari exceeded all expectations. We saw rhinos, crocodiles, and even a tiger! The team made it feel like a luxury experience.</p>
+          <div class="testi-author"><img src="images/Marco-Rossi.jpg" alt="Marco Rossi" /><div><strong>Marco Rossi</strong><span>🇮🇹 Milan, Italy</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="quote">"</div><div class="stars">★★★★★</div>
+          <p>Annapurna Circuit was breathtaking. NepalVista's team was professional, the accommodation comfortable, and food was delicious throughout!</p>
+          <div class="testi-author"><img src="images/James Wilson.jpg" alt="Anna Müller" /><div><strong>Anna Müller</strong><span>🇩🇪 Berlin, Germany</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="quote">"</div><div class="stars">★★★★★</div>
+          <p>I was a solo female traveler and felt completely safe. The guides were respectful and supportive. Highly recommend the Kathmandu cultural tour!</p>
+          <div class="testi-author"><img src="images/Sarah-Chen.jpg" alt="Yuki Tanaka" /><div><strong>Yuki Tanaka</strong><span>🇯🇵 Tokyo, Japan</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="quote">"</div><div class="stars">★★★★★</div>
+          <p>Our group of 6 had an amazing time on the Grand Nepal Tour. Every detail was taken care of — from airport pickup to farewell dinner!</p>
+          <div class="testi-author"><img src="images/Marco-Rossi.jpg" alt="Carlos Mendez" /><div><strong>Carlos Mendez</strong><span>🇪🇸 Barcelona, Spain</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><i class="fa fa-mountain-sun"></i> Nepal<span>Vista</span></a>
+          <p>Your trusted partner for unforgettable Himalayan adventures.</p>
+          <div class="footer-socials">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><i class="fa fa-location-dot"></i> Thamel, Kathmandu</li>
+            <li><i class="fa fa-phone"></i> +977-98XXXXXXXX</li>
+            <li><i class="fa fa-envelope"></i> info@nepalvista.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 NepalVista. All rights reserved.</p>
+        <p>Made with ❤️ in Nepal 🇳🇵</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('hamburger').addEventListener('click', function () {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

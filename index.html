@@ -10,26 +10,24 @@
 </head>
 <body>
 
-  <!-- ========== NAVBAR ========== -->
   <nav class="navbar" id="navbar">
     <div class="container nav-inner">
-      <a href="#home" class="logo"><i class="fa fa-mountain-sun"></i> Nepal<span>Vista</span></a>
+      <a href="index.html" class="logo"><i class="fa fa-mountain-sun"></i> Nepal<span>Vista</span></a>
       <ul class="nav-links" id="navLinks">
-        <li><a href="#home"         class="nav-link active">Home</a></li>
-        <li><a href="#destinations" class="nav-link">Destinations</a></li>
-        <li><a href="#activities"   class="nav-link">Activities</a></li>
-        <li><a href="#packages"     class="nav-link">Packages</a></li>
-        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
-        <li><a href="#contact"      class="nav-link">Contact</a></li>
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="destinations.html" class="nav-link">Destinations</a></li>
+        <li><a href="activities.html" class="nav-link">Activities</a></li>
+        <li><a href="packages.html" class="nav-link">Packages</a></li>
+        <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
       </ul>
       <div class="nav-right">
-        <a href="#contact" class="btn btn-nav">Book Now</a>
+        <a href="contact.html" class="btn btn-nav">Book Now</a>
         <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
       </div>
     </div>
   </nav>
 
-  <!-- ========== HERO ========== -->
   <section class="hero" id="home">
     <div class="hero-bg">
       <img src="images/Himalayan-mountains-Nepal.jpg" alt="Himalayan mountains" />
@@ -39,7 +37,6 @@
       <div class="hero-badge"><i class="fa fa-award"></i> #1 Rated Travel Agency in Nepal</div>
       <h1>Discover the Magic of<br /><span>Nepal's Himalayas</span></h1>
       <p>From Everest Base Camp to Pokhara's lakes — we craft unforgettable journeys through the roof of the world. Your adventure starts here.</p>
-
       <div class="hero-search">
         <div class="search-field">
           <i class="fa fa-map-marker-alt"></i>
@@ -72,7 +69,6 @@
           <i class="fa fa-search"></i> Search Tours
         </button>
       </div>
-
       <div class="hero-stats">
         <div class="h-stat"><strong>15,000+</strong><span>Happy Travelers</span></div>
         <div class="h-div"></div>
@@ -86,29 +82,15 @@
     <div class="scroll-down"><span>Scroll Down</span><i class="fa fa-chevron-down"></i></div>
   </section>
 
-  <!-- ========== FEATURES STRIP ========== -->
   <section class="features-strip">
     <div class="container features-grid">
-      <div class="feature-item">
-        <i class="fa fa-shield-halved"></i>
-        <div><h4>Safe & Insured</h4><p>All trips include travel insurance</p></div>
-      </div>
-      <div class="feature-item">
-        <i class="fa fa-headset"></i>
-        <div><h4>24/7 Support</h4><p>Always available, wherever you are</p></div>
-      </div>
-      <div class="feature-item">
-        <i class="fa fa-tag"></i>
-        <div><h4>Best Price</h4><p>No hidden fees, guaranteed best rates</p></div>
-      </div>
-      <div class="feature-item">
-        <i class="fa fa-medal"></i>
-        <div><h4>Expert Guides</h4><p>Certified, English-speaking guides</p></div>
-      </div>
+      <div class="feature-item"><i class="fa fa-shield-halved"></i><div><h4>Safe &amp; Insured</h4><p>All trips include travel insurance</p></div></div>
+      <div class="feature-item"><i class="fa fa-headset"></i><div><h4>24/7 Support</h4><p>Always available, wherever you are</p></div></div>
+      <div class="feature-item"><i class="fa fa-tag"></i><div><h4>Best Price</h4><p>No hidden fees, guaranteed best rates</p></div></div>
+      <div class="feature-item"><i class="fa fa-medal"></i><div><h4>Expert Guides</h4><p>Certified, English-speaking guides</p></div></div>
     </div>
   </section>
 
-  <!-- ========== DESTINATIONS ========== -->
   <section class="destinations" id="destinations">
     <div class="container">
       <div class="section-head">
@@ -116,119 +98,42 @@
         <h2>Where Would You Like to Go?</h2>
         <p>Explore Nepal's most breathtaking destinations</p>
       </div>
-
-      <div class="filter-tabs">
+      <div class="filter-tabs" id="destFilterTabs">
         <button class="filter-btn active" data-filter="all">All</button>
         <button class="filter-btn" data-filter="trek">Trekking</button>
         <button class="filter-btn" data-filter="culture">Cultural</button>
         <button class="filter-btn" data-filter="wildlife">Wildlife</button>
         <button class="filter-btn" data-filter="adventure">Adventure</button>
       </div>
-
       <div class="dest-grid" id="destGrid">
-
         <div class="dest-card" data-category="trek">
-          <div class="dest-img">
-            <img src="images/Everest-Base-Camp.jpg" alt="Everest Base Camp" />
-            <div class="dest-badge">Most Popular</div>
-            <div class="dest-overlay"><a href="#packages" class="btn btn-sm">Explore</a></div>
-          </div>
-          <div class="dest-info">
-            <div class="dest-top"><h3>Everest Base Camp</h3><span class="dest-rating">★ 4.9</span></div>
-            <p><i class="fa fa-location-dot"></i> Solukhumbu, Nepal</p>
-            <div class="dest-meta">
-              <span><i class="fa fa-clock"></i> 14 Days</span>
-              <span><i class="fa fa-mountain"></i> 5,364m</span>
-              <span class="dest-price">From $1,200</span>
-            </div>
-          </div>
+          <div class="dest-img"><img src="images/Everest-Base-Camp.jpg" alt="Everest Base Camp" /><div class="dest-badge">Most Popular</div><div class="dest-overlay"><a href="packages.html" class="btn btn-sm">Explore</a></div></div>
+          <div class="dest-info"><div class="dest-top"><h3>Everest Base Camp</h3><span class="dest-rating">★ 4.9</span></div><p><i class="fa fa-location-dot"></i> Solukhumbu, Nepal</p><div class="dest-meta"><span><i class="fa fa-clock"></i> 14 Days</span><span><i class="fa fa-mountain"></i> 5,364m</span><span class="dest-price">From $1,200</span></div></div>
         </div>
-
         <div class="dest-card" data-category="trek">
-          <div class="dest-img">
-            <img src="images/Annapurna.jpg" alt="Annapurna Circuit" />
-            <div class="dest-overlay"><a href="#packages" class="btn btn-sm">Explore</a></div>
-          </div>
-          <div class="dest-info">
-            <div class="dest-top"><h3>Annapurna Circuit</h3><span class="dest-rating">★ 4.8</span></div>
-            <p><i class="fa fa-location-dot"></i> Gandaki, Nepal</p>
-            <div class="dest-meta">
-              <span><i class="fa fa-clock"></i> 18 Days</span>
-              <span><i class="fa fa-mountain"></i> 5,416m</span>
-              <span class="dest-price">From $1,400</span>
-            </div>
-          </div>
+          <div class="dest-img"><img src="images/Annapurna.jpg" alt="Annapurna Circuit" /><div class="dest-overlay"><a href="packages.html" class="btn btn-sm">Explore</a></div></div>
+          <div class="dest-info"><div class="dest-top"><h3>Annapurna Circuit</h3><span class="dest-rating">★ 4.8</span></div><p><i class="fa fa-location-dot"></i> Gandaki, Nepal</p><div class="dest-meta"><span><i class="fa fa-clock"></i> 18 Days</span><span><i class="fa fa-mountain"></i> 5,416m</span><span class="dest-price">From $1,400</span></div></div>
         </div>
-
         <div class="dest-card" data-category="culture">
-          <div class="dest-img">
-            <img src="images/Kathmandu.jpg" alt="Kathmandu Valley" />
-            <div class="dest-overlay"><a href="#packages" class="btn btn-sm">Explore</a></div>
-          </div>
-          <div class="dest-info">
-            <div class="dest-top"><h3>Kathmandu Valley</h3><span class="dest-rating">★ 4.7</span></div>
-            <p><i class="fa fa-location-dot"></i> Kathmandu, Nepal</p>
-            <div class="dest-meta">
-              <span><i class="fa fa-clock"></i> 5 Days</span>
-              <span><i class="fa fa-landmark"></i> Heritage</span>
-              <span class="dest-price">From $350</span>
-            </div>
-          </div>
+          <div class="dest-img"><img src="images/Kathmandu.jpg" alt="Kathmandu Valley" /><div class="dest-overlay"><a href="packages.html" class="btn btn-sm">Explore</a></div></div>
+          <div class="dest-info"><div class="dest-top"><h3>Kathmandu Valley</h3><span class="dest-rating">★ 4.7</span></div><p><i class="fa fa-location-dot"></i> Kathmandu, Nepal</p><div class="dest-meta"><span><i class="fa fa-clock"></i> 5 Days</span><span><i class="fa fa-landmark"></i> Heritage</span><span class="dest-price">From $350</span></div></div>
         </div>
-
         <div class="dest-card" data-category="culture">
-          <div class="dest-img">
-            <img src="images/pokhara.jpg" alt="Pokhara" />
-            <div class="dest-overlay"><a href="#packages" class="btn btn-sm">Explore</a></div>
-          </div>
-          <div class="dest-info">
-            <div class="dest-top"><h3>Pokhara Lakeside</h3><span class="dest-rating">★ 4.9</span></div>
-            <p><i class="fa fa-location-dot"></i> Kaski, Nepal</p>
-            <div class="dest-meta">
-              <span><i class="fa fa-clock"></i> 4 Days</span>
-              <span><i class="fa fa-water"></i> Lake View</span>
-              <span class="dest-price">From $280</span>
-            </div>
-          </div>
+          <div class="dest-img"><img src="images/pokhara.jpg" alt="Pokhara" /><div class="dest-overlay"><a href="packages.html" class="btn btn-sm">Explore</a></div></div>
+          <div class="dest-info"><div class="dest-top"><h3>Pokhara Lakeside</h3><span class="dest-rating">★ 4.9</span></div><p><i class="fa fa-location-dot"></i> Kaski, Nepal</p><div class="dest-meta"><span><i class="fa fa-clock"></i> 4 Days</span><span><i class="fa fa-water"></i> Lake View</span><span class="dest-price">From $280</span></div></div>
         </div>
-
         <div class="dest-card" data-category="wildlife">
-          <div class="dest-img">
-            <img src="images/Chitwan Safari.jpg" alt="Chitwan" />
-            <div class="dest-overlay"><a href="#packages" class="btn btn-sm">Explore</a></div>
-          </div>
-          <div class="dest-info">
-            <div class="dest-top"><h3>Chitwan Safari</h3><span class="dest-rating">★ 4.8</span></div>
-            <p><i class="fa fa-location-dot"></i> Chitwan, Nepal</p>
-            <div class="dest-meta">
-              <span><i class="fa fa-clock"></i> 3 Days</span>
-              <span><i class="fa fa-paw"></i> Wildlife</span>
-              <span class="dest-price">From $220</span>
-            </div>
-          </div>
+          <div class="dest-img"><img src="images/Chitwan Safari.jpg" alt="Chitwan" /><div class="dest-overlay"><a href="packages.html" class="btn btn-sm">Explore</a></div></div>
+          <div class="dest-info"><div class="dest-top"><h3>Chitwan Safari</h3><span class="dest-rating">★ 4.8</span></div><p><i class="fa fa-location-dot"></i> Chitwan, Nepal</p><div class="dest-meta"><span><i class="fa fa-clock"></i> 3 Days</span><span><i class="fa fa-paw"></i> Wildlife</span><span class="dest-price">From $220</span></div></div>
         </div>
-
         <div class="dest-card" data-category="adventure">
-          <div class="dest-img">
-            <img src="images/Paragliding Pokhara.jpg" alt="Paragliding" />
-            <div class="dest-overlay"><a href="#packages" class="btn btn-sm">Explore</a></div>
-          </div>
-          <div class="dest-info">
-            <div class="dest-top"><h3>Paragliding Pokhara</h3><span class="dest-rating">★ 5.0</span></div>
-            <p><i class="fa fa-location-dot"></i> Sarangkot, Nepal</p>
-            <div class="dest-meta">
-              <span><i class="fa fa-clock"></i> 1 Day</span>
-              <span><i class="fa fa-wind"></i> Thrilling</span>
-              <span class="dest-price">From $90</span>
-            </div>
-          </div>
+          <div class="dest-img"><img src="images/Paragliding Pokhara.jpg" alt="Paragliding" /><div class="dest-overlay"><a href="packages.html" class="btn btn-sm">Explore</a></div></div>
+          <div class="dest-info"><div class="dest-top"><h3>Paragliding Pokhara</h3><span class="dest-rating">★ 5.0</span></div><p><i class="fa fa-location-dot"></i> Sarangkot, Nepal</p><div class="dest-meta"><span><i class="fa fa-clock"></i> 1 Day</span><span><i class="fa fa-wind"></i> Thrilling</span><span class="dest-price">From $90</span></div></div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ========== ACTIVITIES ========== -->
   <section class="activities" id="activities">
     <div class="container">
       <div class="section-head">
@@ -237,102 +142,16 @@
         <p>Adventure, culture, and nature — Nepal has it all.</p>
       </div>
       <div class="act-grid">
-
-        <div class="act-card">
-          <div class="act-img-wrap">
-            <img src="images/Paraglidingg.jpg" alt="Paragliding" />
-          </div>
-          <div class="act-body">
-            <div class="act-icon-wrap adventure-bg"><i class="fa fa-person-falling-burst"></i></div>
-            <h3>Paragliding</h3>
-            <p>Soar above Pokhara and Phewa Lake with breathtaking Himalayan views.</p>
-            <div class="act-footer">
-              <span class="act-price">From $80</span>
-              <span class="act-tag adventure-tag">ADVENTURE</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="act-card">
-          <div class="act-img-wrap">
-            <img src="images/Jungle-safari.jpg" alt="Jungle Safari" />
-          </div>
-          <div class="act-body">
-            <div class="act-icon-wrap wildlife-bg"><i class="fa fa-paw"></i></div>
-            <h3>Jungle Safari</h3>
-            <p>Spot rhinos, tigers and elephants in Chitwan National Park jungle.</p>
-            <div class="act-footer">
-              <span class="act-price">From $120</span>
-              <span class="act-tag wildlife-tag">WILDLIFE</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="act-card">
-          <div class="act-img-wrap">
-            <img src="images/Everest-Sunrise.jpg" alt="Everest Sunrise" />
-          </div>
-          <div class="act-body">
-            <div class="act-icon-wrap trekking-bg"><i class="fa fa-mountain-sun"></i></div>
-            <h3>Everest Sunrise</h3>
-            <p>Witness the world's most stunning sunrise from Kala Patthar summit.</p>
-            <div class="act-footer">
-              <span class="act-price">From $950</span>
-              <span class="act-tag trekking-tag">TREKKING</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="act-card">
-          <div class="act-img-wrap">
-            <img src="images/Mountain-Peaks.jpg" alt="Mountain Trekking" />
-          </div>
-          <div class="act-body">
-            <div class="act-icon-wrap trekking-bg"><i class="fa fa-person-hiking"></i></div>
-            <h3>Mountain Trekking</h3>
-            <p>Trek scenic Himalayan trails with certified guides and full support team.</p>
-            <div class="act-footer">
-              <span class="act-price">From $200</span>
-              <span class="act-tag trekking-tag">TREKKING</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="act-card">
-          <div class="act-img-wrap">
-            <img src="images/Pashupatinath.jpg" alt="Temple Tour" />
-          </div>
-          <div class="act-body">
-            <div class="act-icon-wrap culture-bg"><i class="fa fa-place-of-worship"></i></div>
-            <h3>Temple & Culture Tour</h3>
-            <p>Explore sacred temples, stupas and the rich spiritual heritage of Nepal.</p>
-            <div class="act-footer">
-              <span class="act-price">From $60</span>
-              <span class="act-tag culture-tag">CULTURE</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="act-card">
-          <div class="act-img-wrap">
-            <img src="images/Trek-path.jpg" alt="Photography Tour" />
-          </div>
-          <div class="act-body">
-            <div class="act-icon-wrap photo-bg"><i class="fa fa-camera"></i></div>
-            <h3>Photography Tour</h3>
-            <p>Capture stunning mountain peaks and landscapes with a professional guide.</p>
-            <div class="act-footer">
-              <span class="act-price">From $150</span>
-              <span class="act-tag photo-tag">PHOTOGRAPHY</span>
-            </div>
-          </div>
-        </div>
-
+        <div class="act-card"><div class="act-img-wrap"><img src="images/Paraglidingg.jpg" alt="Paragliding" /></div><div class="act-body"><div class="act-icon-wrap adventure-bg"><i class="fa fa-person-falling-burst"></i></div><h3>Paragliding</h3><p>Soar above Pokhara and Phewa Lake with breathtaking Himalayan views.</p><div class="act-footer"><span class="act-price">From $80</span><span class="act-tag adventure-tag">ADVENTURE</span></div></div></div>
+        <div class="act-card"><div class="act-img-wrap"><img src="images/Jungle-safari.jpg" alt="Jungle Safari" /></div><div class="act-body"><div class="act-icon-wrap wildlife-bg"><i class="fa fa-paw"></i></div><h3>Jungle Safari</h3><p>Spot rhinos, tigers and elephants in Chitwan National Park jungle.</p><div class="act-footer"><span class="act-price">From $120</span><span class="act-tag wildlife-tag">WILDLIFE</span></div></div></div>
+        <div class="act-card"><div class="act-img-wrap"><img src="images/Everest-Sunrise.jpg" alt="Everest Sunrise" /></div><div class="act-body"><div class="act-icon-wrap trekking-bg"><i class="fa fa-mountain-sun"></i></div><h3>Everest Sunrise</h3><p>Witness the world's most stunning sunrise from Kala Patthar summit.</p><div class="act-footer"><span class="act-price">From $950</span><span class="act-tag trekking-tag">TREKKING</span></div></div></div>
+        <div class="act-card"><div class="act-img-wrap"><img src="images/Mountain-Peaks.jpg" alt="Mountain Trekking" /></div><div class="act-body"><div class="act-icon-wrap trekking-bg"><i class="fa fa-person-hiking"></i></div><h3>Mountain Trekking</h3><p>Trek scenic Himalayan trails with certified guides and full support team.</p><div class="act-footer"><span class="act-price">From $200</span><span class="act-tag trekking-tag">TREKKING</span></div></div></div>
+        <div class="act-card"><div class="act-img-wrap"><img src="images/Pashupatinath.jpg" alt="Temple Tour" /></div><div class="act-body"><div class="act-icon-wrap culture-bg"><i class="fa fa-place-of-worship"></i></div><h3>Temple &amp; Culture Tour</h3><p>Explore sacred temples, stupas and the rich spiritual heritage of Nepal.</p><div class="act-footer"><span class="act-price">From $60</span><span class="act-tag culture-tag">CULTURE</span></div></div></div>
+        <div class="act-card"><div class="act-img-wrap"><img src="images/Trek-path.jpg" alt="Photography Tour" /></div><div class="act-body"><div class="act-icon-wrap photo-bg"><i class="fa fa-camera"></i></div><h3>Photography Tour</h3><p>Capture stunning mountain peaks and landscapes with a professional guide.</p><div class="act-footer"><span class="act-price">From $150</span><span class="act-tag photo-tag">PHOTOGRAPHY</span></div></div></div>
       </div>
     </div>
   </section>
 
-  <!-- ========== PACKAGES ========== -->
   <section class="packages" id="packages">
     <div class="container">
       <div class="section-head">
@@ -341,73 +160,26 @@
         <p>All packages include accommodation, guide, transport, and meals</p>
       </div>
       <div class="packages-grid">
-
         <div class="pkg-card">
-          <div class="pkg-header pkg-green">
-            <p class="pkg-label">Basic</p>
-            <h3>Kathmandu<br/>Highlights</h3>
-            <div class="pkg-price-wrap">
-              <span class="cur">$</span><span class="pnum">350</span><span class="per">/person</span>
-            </div>
-          </div>
-          <ul class="pkg-features">
-            <li><i class="fa fa-check"></i> 5 Days / 4 Nights</li>
-            <li><i class="fa fa-check"></i> 3-star hotel stay</li>
-            <li><i class="fa fa-check"></i> City tour with guide</li>
-            <li><i class="fa fa-check"></i> Airport transfers</li>
-            <li><i class="fa fa-check"></i> Breakfast included</li>
-            <li class="no"><i class="fa fa-times"></i> Trekking permit</li>
-            <li class="no"><i class="fa fa-times"></i> Porter service</li>
-          </ul>
-          <a href="#contact" class="btn-pkg-outline">Book This Package</a>
+          <div class="pkg-header pkg-green"><p class="pkg-label">Basic</p><h3>Kathmandu<br/>Highlights</h3><div class="pkg-price-wrap"><span class="cur">$</span><span class="pnum">350</span><span class="per">/person</span></div></div>
+          <ul class="pkg-features"><li><i class="fa fa-check"></i> 5 Days / 4 Nights</li><li><i class="fa fa-check"></i> 3-star hotel stay</li><li><i class="fa fa-check"></i> City tour with guide</li><li><i class="fa fa-check"></i> Airport transfers</li><li><i class="fa fa-check"></i> Breakfast included</li><li class="no"><i class="fa fa-times"></i> Trekking permit</li><li class="no"><i class="fa fa-times"></i> Porter service</li></ul>
+          <a href="contact.html" class="btn-pkg-outline">Book This Package</a>
         </div>
-
         <div class="pkg-card popular">
           <div class="pop-badge">Most Popular</div>
-          <div class="pkg-header pkg-dark">
-            <p class="pkg-label">Popular</p>
-            <h3>Everest Base<br/>Camp Trek</h3>
-            <div class="pkg-price-wrap">
-              <span class="cur">$</span><span class="pnum">1,200</span><span class="per">/person</span>
-            </div>
-          </div>
-          <ul class="pkg-features">
-            <li><i class="fa fa-check"></i> 14 Days / 13 Nights</li>
-            <li><i class="fa fa-check"></i> Tea house accommodation</li>
-            <li><i class="fa fa-check"></i> Experienced trek guide</li>
-            <li><i class="fa fa-check"></i> All meals included</li>
-            <li><i class="fa fa-check"></i> Trekking permits</li>
-            <li><i class="fa fa-check"></i> Porter service</li>
-            <li><i class="fa fa-check"></i> Emergency helicopter backup</li>
-          </ul>
-          <a href="#contact" class="btn-pkg-gold">Book This Package</a>
+          <div class="pkg-header pkg-dark"><p class="pkg-label">Popular</p><h3>Everest Base<br/>Camp Trek</h3><div class="pkg-price-wrap"><span class="cur">$</span><span class="pnum">1,200</span><span class="per">/person</span></div></div>
+          <ul class="pkg-features"><li><i class="fa fa-check"></i> 14 Days / 13 Nights</li><li><i class="fa fa-check"></i> Tea house accommodation</li><li><i class="fa fa-check"></i> Experienced trek guide</li><li><i class="fa fa-check"></i> All meals included</li><li><i class="fa fa-check"></i> Trekking permits</li><li><i class="fa fa-check"></i> Porter service</li><li><i class="fa fa-check"></i> Emergency helicopter backup</li></ul>
+          <a href="contact.html" class="btn-pkg-gold">Book This Package</a>
         </div>
-
         <div class="pkg-card">
-          <div class="pkg-header pkg-premium">
-            <p class="pkg-label">Premium</p>
-            <h3>Nepal Grand<br/>Tour</h3>
-            <div class="pkg-price-wrap">
-              <span class="cur">$</span><span class="pnum">2,500</span><span class="per">/person</span>
-            </div>
-          </div>
-          <ul class="pkg-features">
-            <li><i class="fa fa-check"></i> 21 Days / 20 Nights</li>
-            <li><i class="fa fa-check"></i> 5-star hotel + lodge</li>
-            <li><i class="fa fa-check"></i> Private guide & vehicle</li>
-            <li><i class="fa fa-check"></i> All meals + snacks</li>
-            <li><i class="fa fa-check"></i> EBC + Chitwan + Pokhara</li>
-            <li><i class="fa fa-check"></i> Porter + equipment</li>
-            <li><i class="fa fa-check"></i> Travel insurance included</li>
-          </ul>
-          <a href="#contact" class="btn-pkg-outline">Book This Package</a>
+          <div class="pkg-header pkg-premium"><p class="pkg-label">Premium</p><h3>Nepal Grand<br/>Tour</h3><div class="pkg-price-wrap"><span class="cur">$</span><span class="pnum">2,500</span><span class="per">/person</span></div></div>
+          <ul class="pkg-features"><li><i class="fa fa-check"></i> 21 Days / 20 Nights</li><li><i class="fa fa-check"></i> 5-star hotel + lodge</li><li><i class="fa fa-check"></i> Private guide &amp; vehicle</li><li><i class="fa fa-check"></i> All meals + snacks</li><li><i class="fa fa-check"></i> EBC + Chitwan + Pokhara</li><li><i class="fa fa-check"></i> Porter + equipment</li><li><i class="fa fa-check"></i> Travel insurance included</li></ul>
+          <a href="contact.html" class="btn-pkg-outline">Book This Package</a>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- ========== GALLERY — 6 items only ========== -->
   <section class="gallery" id="gallery">
     <div class="container">
       <div class="section-head">
@@ -416,42 +188,16 @@
         <p>Real photos from real adventures with our travelers</p>
       </div>
       <div class="gallery-grid">
-
-        <div class="g-item large">
-          <img src="images/Everest-Sunrise.jpg" alt="Everest Sunrise" />
-          <div class="g-overlay"><span>Everest Sunrise</span></div>
-        </div>
-
-        <div class="g-item">
-          <img src="images/Mountain-Peaks.jpg" alt="Mountain Peaks" />
-          <div class="g-overlay"><span>Annapurna Peaks</span></div>
-        </div>
-
-        <div class="g-item">
-          <img src="images/Pashupatinath.jpg" alt="Pashupatinath" />
-          <div class="g-overlay"><span>Kathmandu Temple</span></div>
-        </div>
-
-        <div class="g-item">
-          <img src="images/Trek-path.jpg" alt="Trek Path" />
-          <div class="g-overlay"><span>Trekking Path</span></div>
-        </div>
-
-        <div class="g-item">
-          <img src="images/Paraglidingg.jpg" alt="Paragliding" />
-          <div class="g-overlay"><span>Paragliding</span></div>
-        </div>
-
-        <div class="g-item">
-          <img src="images/Jungle-safari.jpg" alt="Jungle Safari" />
-          <div class="g-overlay"><span>Jungle Safari</span></div>
-        </div>
-
+        <div class="g-item large"><img src="images/Everest-Sunrise.jpg" alt="Everest Sunrise" /><div class="g-overlay"><span>Everest Sunrise</span></div></div>
+        <div class="g-item"><img src="images/Mountain-Peaks.jpg" alt="Mountain Peaks" /><div class="g-overlay"><span>Annapurna Peaks</span></div></div>
+        <div class="g-item"><img src="images/Pashupatinath.jpg" alt="Pashupatinath" /><div class="g-overlay"><span>Kathmandu Temple</span></div></div>
+        <div class="g-item"><img src="images/Trek-path.jpg" alt="Trek Path" /><div class="g-overlay"><span>Trekking Path</span></div></div>
+        <div class="g-item"><img src="images/Paraglidingg.jpg" alt="Paragliding" /><div class="g-overlay"><span>Paragliding</span></div></div>
+        <div class="g-item"><img src="images/Jungle-safari.jpg" alt="Jungle Safari" /><div class="g-overlay"><span>Jungle Safari</span></div></div>
       </div>
     </div>
   </section>
 
-  <!-- ========== TESTIMONIALS ========== -->
   <section class="testimonials" id="testimonials">
     <div class="container">
       <div class="section-head">
@@ -460,66 +206,24 @@
         <p class="white-p">Real experiences from real adventurers who trusted us</p>
       </div>
       <div class="testi-grid">
-
-        <div class="testi-card">
-          <div class="quote">"</div>
-          <div class="stars">★★★★★</div>
-          <p>The Everest Base Camp trek was the most incredible experience of my life. Our guide Pemba was knowledgeable and always kept us safe. Absolutely worth every penny!</p>
-          <div class="testi-author">
-            <img src="images/James Wilson.jpg" alt="James Wilson" />
-            <div><strong>James Wilson</strong><span>🇬🇧 London, UK</span></div>
-          </div>
-        </div>
-
-        <div class="testi-card featured-testi">
-          <div class="quote">"</div>
-          <div class="stars">★★★★★</div>
-          <p>From booking to the last day, everything was perfectly organized. Pokhara was magical — the paragliding was something I'll never forget. NepalVista made my dream trip come true!</p>
-          <div class="testi-author">
-            <img src="images/Sarah-Chen.jpg" alt="Sarah Chen" />
-            <div><strong>Sarah Chen</strong><span>🇺🇸 New York, USA</span></div>
-          </div>
-        </div>
-
-        <div class="testi-card">
-          <div class="quote">"</div>
-          <div class="stars">★★★★★</div>
-          <p>Chitwan safari exceeded all expectations. We saw rhinos, crocodiles, and even a tiger! The team made it feel like a luxury experience even in the jungle.</p>
-          <div class="testi-author">
-            <img src="images/Marco-Rossi.jpg" alt="Marco Rossi" />
-            <div><strong>Marco Rossi</strong><span>🇮🇹 Milan, Italy</span></div>
-          </div>
-        </div>
-
+        <div class="testi-card"><div class="quote">"</div><div class="stars">★★★★★</div><p>The Everest Base Camp trek was the most incredible experience of my life. Our guide Pemba was knowledgeable and always kept us safe. Absolutely worth every penny!</p><div class="testi-author"><img src="images/James Wilson.jpg" alt="James Wilson" /><div><strong>James Wilson</strong><span>🇬🇧 London, UK</span></div></div></div>
+        <div class="testi-card featured-testi"><div class="quote">"</div><div class="stars">★★★★★</div><p>From booking to the last day, everything was perfectly organized. Pokhara was magical — the paragliding was something I'll never forget. NepalVista made my dream trip come true!</p><div class="testi-author"><img src="images/Sarah-Chen.jpg" alt="Sarah Chen" /><div><strong>Sarah Chen</strong><span>🇺🇸 New York, USA</span></div></div></div>
+        <div class="testi-card"><div class="quote">"</div><div class="stars">★★★★★</div><p>Chitwan safari exceeded all expectations. We saw rhinos, crocodiles, and even a tiger! The team made it feel like a luxury experience even in the jungle.</p><div class="testi-author"><img src="images/Marco-Rossi.jpg" alt="Marco Rossi" /><div><strong>Marco Rossi</strong><span>🇮🇹 Milan, Italy</span></div></div></div>
       </div>
     </div>
   </section>
 
-  <!-- ========== CONTACT ========== -->
   <section class="contact" id="contact">
     <div class="container contact-grid">
-
       <div class="contact-info">
         <p class="label-tag">Plan Your Trip</p>
         <h2>Ready to Start Your Adventure?</h2>
         <p>Fill out the form and our travel experts will get back to you within 24 hours with a custom itinerary.</p>
         <div class="contact-items">
-          <div class="contact-item">
-            <i class="fa fa-location-dot"></i>
-            <div><strong>Office Address</strong><p>Thamel, Kathmandu, Nepal</p></div>
-          </div>
-          <div class="contact-item">
-            <i class="fa fa-phone"></i>
-            <div><strong>Phone / WhatsApp</strong><p>+977-98XXXXXXXX</p></div>
-          </div>
-          <div class="contact-item">
-            <i class="fa fa-envelope"></i>
-            <div><strong>Email</strong><p>info@nepalvista.com</p></div>
-          </div>
-          <div class="contact-item">
-            <i class="fa fa-clock"></i>
-            <div><strong>Office Hours</strong><p>Sun–Fri: 9:00 AM – 6:00 PM</p></div>
-          </div>
+          <div class="contact-item"><i class="fa fa-location-dot"></i><div><strong>Office Address</strong><p>Thamel, Kathmandu, Nepal</p></div></div>
+          <div class="contact-item"><i class="fa fa-phone"></i><div><strong>Phone / WhatsApp</strong><p>+977-98XXXXXXXX</p></div></div>
+          <div class="contact-item"><i class="fa fa-envelope"></i><div><strong>Email</strong><p>info@nepalvista.com</p></div></div>
+          <div class="contact-item"><i class="fa fa-clock"></i><div><strong>Office Hours</strong><p>Sun–Fri: 9:00 AM – 6:00 PM</p></div></div>
         </div>
         <div class="contact-socials">
           <a href="#"><i class="fab fa-facebook"></i></a>
@@ -528,84 +232,35 @@
           <a href="#"><i class="fab fa-tripadvisor"></i></a>
         </div>
       </div>
-
       <div class="contact-form-wrap">
         <h3>Send Booking Inquiry</h3>
         <form id="bookingForm">
           <div class="form-row">
-            <div class="form-group">
-              <label>Full Name</label>
-              <input type="text" id="bName" placeholder="Your full name" />
-              <span class="error-msg" id="bNameErr">Please enter your name.</span>
-            </div>
-            <div class="form-group">
-              <label>Email Address</label>
-              <input type="email" id="bEmail" placeholder="your@email.com" />
-              <span class="error-msg" id="bEmailErr">Please enter a valid email.</span>
-            </div>
+            <div class="form-group"><label>Full Name</label><input type="text" id="bName" placeholder="Your full name" /><span class="error-msg" id="bNameErr">Please enter your name.</span></div>
+            <div class="form-group"><label>Email Address</label><input type="email" id="bEmail" placeholder="your@email.com" /><span class="error-msg" id="bEmailErr">Please enter a valid email.</span></div>
           </div>
           <div class="form-row">
-            <div class="form-group">
-              <label>Destination</label>
-              <select id="bDest">
-                <option value="">Select destination</option>
-                <option>Everest Base Camp</option>
-                <option>Annapurna Circuit</option>
-                <option>Pokhara</option>
-                <option>Kathmandu Valley</option>
-                <option>Chitwan Safari</option>
-              </select>
-              <span class="error-msg" id="bDestErr">Please select a destination.</span>
-            </div>
-            <div class="form-group">
-              <label>Travel Date</label>
-              <input type="date" id="bDate" />
-              <span class="error-msg" id="bDateErr">Please select a travel date.</span>
-            </div>
+            <div class="form-group"><label>Destination</label><select id="bDest"><option value="">Select destination</option><option>Everest Base Camp</option><option>Annapurna Circuit</option><option>Pokhara</option><option>Kathmandu Valley</option><option>Chitwan Safari</option></select><span class="error-msg" id="bDestErr">Please select a destination.</span></div>
+            <div class="form-group"><label>Travel Date</label><input type="date" id="bDate" /><span class="error-msg" id="bDateErr">Please select a travel date.</span></div>
           </div>
           <div class="form-row">
-            <div class="form-group">
-              <label>Number of Travelers</label>
-              <select id="bTravelers">
-                <option>1 Person</option>
-                <option>2 People</option>
-                <option>3-5 People</option>
-                <option>6+ People</option>
-              </select>
-            </div>
-            <div class="form-group">
-              <label>Budget (USD)</label>
-              <select id="bBudget">
-                <option>Under $500</option>
-                <option>$500–$1,000</option>
-                <option>$1,000–$2,000</option>
-                <option>$2,000+</option>
-              </select>
-            </div>
+            <div class="form-group"><label>Number of Travelers</label><select id="bTravelers"><option>1 Person</option><option>2 People</option><option>3-5 People</option><option>6+ People</option></select></div>
+            <div class="form-group"><label>Budget (USD)</label><select id="bBudget"><option>Under $500</option><option>$500–$1,000</option><option>$1,000–$2,000</option><option>$2,000+</option></select></div>
           </div>
-          <div class="form-group">
-            <label>Special Requests / Message</label>
-            <textarea id="bMessage" rows="4" placeholder="Tell us your preferences or special needs..."></textarea>
-          </div>
-          <button type="submit" class="btn-submit">
-            <i class="fa fa-paper-plane"></i> Send Booking Inquiry
-          </button>
-          <div class="success-msg" id="bookingSuccess">
-            <i class="fa fa-check-circle"></i> Inquiry sent! We'll contact you within 24 hours.
-          </div>
+          <div class="form-group"><label>Special Requests / Message</label><textarea id="bMessage" rows="4" placeholder="Tell us your preferences or special needs..."></textarea></div>
+          <button type="submit" class="btn-submit"><i class="fa fa-paper-plane"></i> Send Booking Inquiry</button>
+          <div class="success-msg" id="bookingSuccess"><i class="fa fa-check-circle"></i> Inquiry sent! We'll contact you within 24 hours.</div>
         </form>
       </div>
-
     </div>
   </section>
 
-  <!-- ========== FOOTER ========== -->
   <footer class="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="#home" class="logo"><i class="fa fa-mountain-sun"></i> Nepal<span>Vista</span></a>
-          <p>Your trusted partner for unforgettable Himalayan adventures. Explore Nepal with confidence, comfort, and care.</p>
+          <a href="index.html" class="logo"><i class="fa fa-mountain-sun"></i> Nepal<span>Vista</span></a>
+          <p>Your trusted partner for unforgettable Himalayan adventures.</p>
           <div class="footer-socials">
             <a href="#"><i class="fab fa-facebook"></i></a>
             <a href="#"><i class="fab fa-instagram"></i></a>
@@ -616,21 +271,21 @@
         <div class="footer-col">
           <h4>Quick Links</h4>
           <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#destinations">Destinations</a></li>
-            <li><a href="#activities">Activities</a></li>
-            <li><a href="#packages">Packages</a></li>
-            <li><a href="#contact">Contact</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="contact.html">Contact</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Popular Tours</h4>
           <ul>
-            <li><a href="#packages">Everest Base Camp</a></li>
-            <li><a href="#packages">Annapurna Circuit</a></li>
-            <li><a href="#packages">Pokhara Lakeside</a></li>
-            <li><a href="#packages">Chitwan Safari</a></li>
-            <li><a href="#packages">Kathmandu Heritage</a></li>
+            <li><a href="packages.html">Everest Base Camp</a></li>
+            <li><a href="packages.html">Annapurna Circuit</a></li>
+            <li><a href="packages.html">Pokhara Lakeside</a></li>
+            <li><a href="packages.html">Chitwan Safari</a></li>
+            <li><a href="packages.html">Kathmandu Heritage</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -644,26 +299,89 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2025 NepalVista. All rights reserved.</p>
+        <p>© 2025 NepalVista. All rights reserved.</p>
         <p>Made with ❤️ in Nepal 🇳🇵</p>
       </div>
     </div>
   </footer>
 
-  <!-- Back to Top -->
   <button class="back-top" id="backTop"><i class="fa fa-arrow-up"></i></button>
 
-  <!-- Search Modal -->
   <div class="modal-overlay" id="searchModal">
     <div class="modal-box">
       <button class="modal-close" onclick="closeModal()"><i class="fa fa-times"></i></button>
       <i class="fa fa-search modal-icon"></i>
       <h3>Tour Search Result</h3>
       <p id="searchResult">Searching...</p>
-      <a href="#packages" class="btn-modal" onclick="closeModal()">View All Packages</a>
+      <a href="packages.html" class="btn-modal" onclick="closeModal()">View All Packages</a>
     </div>
   </div>
 
-  <script src="script.js"></script>
+  <script>
+    document.getElementById('hamburger').addEventListener('click', function () {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+    window.addEventListener('scroll', function () {
+      var navbar = document.getElementById('navbar');
+      var backTop = document.getElementById('backTop');
+      if (window.scrollY > 60) {
+        navbar.classList.add('scrolled');
+        if (backTop) backTop.classList.add('visible');
+      } else {
+        navbar.classList.remove('scrolled');
+        if (backTop) backTop.classList.remove('visible');
+      }
+    });
+    document.getElementById('backTop').addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+    var filterBtns = document.querySelectorAll('#destFilterTabs .filter-btn');
+    var destCards = document.querySelectorAll('#destGrid .dest-card');
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        filterBtns.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        var filter = btn.getAttribute('data-filter');
+        destCards.forEach(function (card) {
+          card.style.display = (filter === 'all' || card.getAttribute('data-category') === filter) ? 'block' : 'none';
+        });
+      });
+    });
+    var today = new Date().toISOString().split('T')[0];
+    document.getElementById('travelDate').setAttribute('min', today);
+    document.getElementById('bDate').setAttribute('min', today);
+    function searchTour() {
+      var dest = document.getElementById('destination').value;
+      var date = document.getElementById('travelDate').value;
+      var travelers = document.getElementById('travelers').value;
+      var modal = document.getElementById('searchModal');
+      var result = document.getElementById('searchResult');
+      modal.classList.add('show');
+      if (!dest) { result.textContent = 'Please select a destination to search for tours.'; return; }
+      var dateText = '';
+      if (date) { var d = new Date(date); dateText = ' on ' + d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }); }
+      result.textContent = 'Great! We found tours to ' + dest + dateText + (travelers ? ' for ' + travelers : '') + '. Check our packages below!';
+    }
+    function closeModal() { document.getElementById('searchModal').classList.remove('show'); }
+    document.getElementById('searchModal').addEventListener('click', function (e) { if (e.target === this) closeModal(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModal(); });
+    document.getElementById('bookingForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var bName = document.getElementById('bName');
+      var bEmail = document.getElementById('bEmail');
+      var bDest = document.getElementById('bDest');
+      var bDate = document.getElementById('bDate');
+      [bName, bEmail, bDest, bDate].forEach(function (f) { f.classList.remove('error'); });
+      document.querySelectorAll('.error-msg').forEach(function (el) { el.classList.remove('show'); });
+      document.getElementById('bookingSuccess').classList.remove('show');
+      var valid = true;
+      if (bName.value.trim() === '') { bName.classList.add('error'); document.getElementById('bNameErr').classList.add('show'); valid = false; }
+      if (!bEmail.value.includes('@') || !bEmail.value.includes('.')) { bEmail.classList.add('error'); document.getElementById('bEmailErr').classList.add('show'); valid = false; }
+      if (!bDest.value) { bDest.classList.add('error'); document.getElementById('bDestErr').classList.add('show'); valid = false; }
+      if (!bDate.value) { bDate.classList.add('error'); document.getElementById('bDateErr').classList.add('show'); valid = false; }
+      else { var t = new Date(); t.setHours(0,0,0,0); if (new Date(bDate.value) < t) { bDate.classList.add('error'); document.getElementById('bDateErr').textContent = 'Travel date cannot be in the past.'; document.getElementById('bDateErr').classList.add('show'); valid = false; } }
+      if (valid) { document.getElementById('bookingSuccess').classList.add('show'); this.reset(); setTimeout(function () { document.getElementById('bookingSuccess').classList.remove('show'); }, 6000); }
+    });
+  </script>
 </body>
 </html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinations — NepalVista</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><i class="fa fa-mountain-sun"></i> Nepal<span>Vista</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="destinations.html" class="nav-link active">Destinations</a></li>
+        <li><a href="activities.html" class="nav-link">Activities</a></li>
+        <li><a href="packages.html" class="nav-link">Packages</a></li>
+        <li><a href="reviews.html" class="nav-link">Reviews</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="contact.html" class="btn btn-nav">Book Now</a>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-header">
+    <div class="page-header-bg">
+      <img src="images/Himalayan-mountains-Nepal.jpg" alt="Destinations" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container page-header-content">
+      <h1>Our <span>Destinations</span></h1>
+      <p>Explore Nepal's most breathtaking places</p>
+    </div>
+  </section>
+
+  <section class="destinations" style="padding:80px 0; background:var(--cream);">
+    <div class="container">
+      <div class="filter-tabs" id="destFilterTabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="trek">Trekking</button>
+        <button class="filter-btn" data-filter="culture">Cultural</button>
+        <button class="filter-btn" data-filter="wildlife">Wildlife</button>
+        <button class="filter-btn" data-filter="adventure">Adventure</button>
+      </div>
+      <div class="dest-grid" id="destGrid">
+        <div class="dest-card" data-category="trek">
+          <div class="dest-img"><img src="images/Everest-Base-Camp.jpg" alt="Everest Base Camp" /><div class="dest-badge">Most Popular</div><div class="dest-overlay"><a href="packages.html" class="btn btn-sm">Explore</a></div></div>
+          <div class="dest-info"><div class="dest-top"><h3>Everest Base Camp</h3><span class="dest-rating">★ 4.9</span></div><p><i class="fa fa-location-dot"></i> Solukhumbu, Nepal</p><div class="dest-meta"><span><i class="fa fa-clock"></i> 14 Days</span><span><i class="fa fa-mountain"></i> 5,364m</span><span class="dest-price">From $1,200</span></div></div>
+        </div>
+        <div class="dest-card" data-category="trek">
+          <div class="dest-img"><img src="images/Annapurna.jpg" alt="Annapurna Circuit" /><div class="dest-overlay"><a href="packages.html" class="btn btn-sm">Explore</a></div></div>
+          <div class="dest-info"><div class="dest-top"><h3>Annapurna Circuit</h3><span class="dest-rating">★ 4.8</span></div><p><i class="fa fa-location-dot"></i> Gandaki, Nepal</p><div class="dest-meta"><span><i class="fa fa-clock"></i> 18 Days</span><span><i class="fa fa-mountain"></i> 5,416m</span><span class="dest-price">From $1,400</span></div></div>
+        </div>
+        <div class="dest-card" data-category="culture">
+          <div class="dest-img"><img src="images/Kathmandu.jpg" alt="Kathmandu Valley" /><div class="dest-overlay"><a href="packages.html" class="btn btn-sm">Explore</a></div></div>
+          <div class="dest-info"><div class="dest-top"><h3>Kathmandu Valley</h3><span class="dest-rating">★ 4.7</span></div><p><i class="fa fa-location-dot"></i> Kathmandu, Nepal</p><div class="dest-meta"><span><i class="fa fa-clock"></i> 5 Days</span><span><i class="fa fa-landmark"></i> Heritage</span><span class="dest-price">From $350</span></div></div>
+        </div>
+        <div class="dest-card" data-category="culture">
+          <div class="dest-img"><img src="images/pokhara.jpg" alt="Pokhara" /><div class="dest-overlay"><a href="packages.html" class="btn btn-sm">Explore</a></div></div>
+          <div class="dest-info"><div class="dest-top"><h3>Pokhara Lakeside</h3><span class="dest-rating">★ 4.9</span></div><p><i class="fa fa-location-dot"></i> Kaski, Nepal</p><div class="dest-meta"><span><i class="fa fa-clock"></i> 4 Days</span><span><i class="fa fa-water"></i> Lake View</span><span class="dest-price">From $280</span></div></div>
+        </div>
+        <div class="dest-card" data-category="wildlife">
+          <div class="dest-img"><img src="images/Chitwan Safari.jpg" alt="Chitwan" /><div class="dest-overlay"><a href="packages.html" class="btn btn-sm">Explore</a></div></div>
+          <div class="dest-info"><div class="dest-top"><h3>Chitwan Safari</h3><span class="dest-rating">★ 4.8</span></div><p><i class="fa fa-location-dot"></i> Chitwan, Nepal</p><div class="dest-meta"><span><i class="fa fa-clock"></i> 3 Days</span><span><i class="fa fa-paw"></i> Wildlife</span><span class="dest-price">From $220</span></div></div>
+        </div>
+        <div class="dest-card" data-category="adventure">
+          <div class="dest-img"><img src="images/Paragliding Pokhara.jpg" alt="Paragliding" /><div class="dest-overlay"><a href="packages.html" class="btn btn-sm">Explore</a></div></div>
+          <div class="dest-info"><div class="dest-top"><h3>Paragliding Pokhara</h3><span class="dest-rating">★ 5.0</span></div><p><i class="fa fa-location-dot"></i> Sarangkot, Nepal</p><div class="dest-meta"><span><i class="fa fa-clock"></i> 1 Day</span><span><i class="fa fa-wind"></i> Thrilling</span><span class="dest-price">From $90</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo"><i class="fa fa-mountain-sun"></i> Nepal<span>Vista</span></a>
+          <p>Your trusted partner for unforgettable Himalayan adventures.</p>
+          <div class="footer-socials">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><i class="fa fa-location-dot"></i> Thamel, Kathmandu</li>
+            <li><i class="fa fa-phone"></i> +977-98XXXXXXXX</li>
+            <li><i class="fa fa-envelope"></i> info@nepalvista.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 NepalVista. All rights reserved.</p>
+        <p>Made with ❤️ in Nepal 🇳🇵</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('hamburger').addEventListener('click', function () {
+      document.getElementById('navLinks').classList.toggle('open');
+    });
+    var filterBtns = document.querySelectorAll('#destFilterTabs .filter-btn');
+    var destCards = document.querySelectorAll('#destGrid .dest-card');
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        filterBtns.forEach(function (b) { b.classList.remove('active'); });
+        btn.classList.add('active');
+        var filter = btn.getAttribute('data-filter');
+        destCards.forEach(function (card) {
+          card.style.display = (filter === 'all' || card.getAttribute('data-category') === filter) ? 'block' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
